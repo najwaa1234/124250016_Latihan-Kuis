@@ -1,0 +1,83 @@
+body {
+    background-color: #f6fff8
+}
+
+.home h1{
+    text-align: left;
+    margin-top: 30px;
+    margin-left: 90px;
+    font-style: italic;
+    color: #344E41;
+}
+
+.konten{
+    display: flex;
+    gap: 5px;
+    max-width: 1200px;
+    margin-left: 40px;
+    align-items: flex-start;
+}
+
+.gambar-kiri img {
+    width: 550px;
+    margin-left: 50px;
+    margin-top: 10px;
+    border: 5px solid #718355;
+    border-radius: 15px;
+}
+
+.tombol{
+    margin-top: 10px;
+    margin-left: 50px;
+    width: fit-content;
+}
+
+.deskripsi {
+    max-width: 600px;
+    text-align: justify;
+    margin-top: 10px;
+}
+
+.deskripsi h6 {
+    margin-left: 30px;
+}
+
+.deskripsi ol {
+    margin-top: 10px;
+    padding-left: 20px;
+    font-size: 14px;
+    margin-left: 30px;
+    color: #588157;
+}
+
+.deskripsi p{
+    font-size: 14px;
+    margin-left: 30px;
+    color: #344E41;
+}
+
+.logiin {
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.penutup {
+    text-align: center;
+    margin-top: 30px;
+    font-style: italic;
+}
+
+.judul {
+    text-align: center;
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+.gambar-kucing img {
+  width: 650px;
+  height: auto;
+  display: block;
+  margin: 8px auto;
+}
