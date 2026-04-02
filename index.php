@@ -28,7 +28,7 @@
   <div class="konten">
     <div class="gambar-kiri">
       <img src="kucengg.jpg" alt="kucing">
-      <a href="https://www.royalcanin.com/id/cats/breeds?category=short%20coat" button type="button" class="btn btn-secondary tombol">Informasi Lebih Lanjut</a>
+      <a href="https://www.royalcanin.com/id/cats/breeds?category=short%20coat" class="btn btn-secondary tombol">Informasi Lebih Lanjut</a>
     </div>
     <div class="deskripsi">
       <p>Kucing adalah hewan peliharaan yang dikenal lucu, menggemaskan, dan sering jadi teman setia di rumah. Selain memiliki penampilan yang menarik, kucing juga terkenal dengan sifatnya yang mandiri namun tetap bisa menunjukkan kasih sayang kepada pemiliknya. Tingkah lakunya yang aktif, suka bermain, dan kadang menggemaskan sering membuat suasana menjadi lebih hidup.</p>
